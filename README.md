@@ -168,6 +168,9 @@ kubectl apply -f clusters/local/application.yaml
 # 5. Verify
 argocd app list
 argocd app get nginx-local
+
+# 6. Access the NGINX service
+kubectl port-forward svc/nginx 8081:80 -n test
 ```
 
 ---
